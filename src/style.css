@@ -1,0 +1,75 @@
+:root {
+  /* SonicDoor dashboard — deep "control room" dark theme */
+  --bg: #0a0d13;
+  --bg-2: #0e121b;
+  --panel: #121826;
+  --panel-2: #161d2e;
+  --border: #20283a;
+  --grid: rgba(255, 255, 255, 0.06);
+
+  --text: #c4cee0;
+  --text-strong: #f1f5fd;
+  --muted: #6b7689;
+
+  --accent: #38e8c6; /* ventilation / signature */
+  --accent-2: #7c9cff; /* occupancy */
+  --enter: #34d399; /* enter direction */
+  --exit: #f5a524; /* exit direction */
+  --warn: #f5a524;
+  --bad: #f43f5e;
+
+  --mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Consolas, monospace;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  color-scheme: dark;
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(56, 232, 198, 0.08), transparent 60%),
+    radial-gradient(1000px 500px at 0% 0%, rgba(124, 156, 255, 0.07), transparent 55%),
+    var(--bg);
+  min-height: 100vh;
+  color: var(--text);
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-strong);
+  margin: 0;
+  font-weight: 600;
+}
+
+::selection {
+  background: rgba(56, 232, 198, 0.25);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 6px;
+}
